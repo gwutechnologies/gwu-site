@@ -1243,6 +1243,23 @@ nav.scrolled .nav-links a:hover {
   object-fit: contain
 }
 
+/* Wide wordmark logos: pill instead of circle so the text stays legible */
+.customer-logo-wrap--wide {
+  width: 174px;
+  border-radius: 60px
+}
+
+.customer-logo-wrap--wide::before {
+  content: none
+}
+
+/* Oversized on purpose: the PNG has transparent side padding, which the pill clips */
+.customer-logo-wrap--wide .customer-logo {
+  width: 220px;
+  max-width: none;
+  flex-shrink: 0
+}
+
 .customer-name {
   font-family: 'Rajdhani', sans-serif;
   font-size: 1.1rem;
